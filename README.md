@@ -1,12 +1,24 @@
+# Bonjour, moi c'est Olivier 👋
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=olivierlopez44&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=olivierlopez44&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=olivierlopez44&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Ingénieur logiciel embarqué depuis 10 ans, je conçois des systèmes de contrôle-commande et de gestion de tableaux électriques pour l'énergie et le ferroviaire.
 
----
-[![](https://visitcount.itsvg.in/api?id=olivierlopez44&icon=0&color=0)](https://visitcount.itsvg.in)
+Mon terrain de jeu va du microcontrôleur à l'IHM. J'aime les sujets où le matériel et le logiciel se rencontrent : bring-up de cartes, choix d'architecture, debug terrain.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Ce que je fais
+
+- **Firmware** : C sur STM32 / FreeRTOS
+- **Linux embarqué** : BSP et images Buildroot, i.MX8M Plus, PC industriels
+- **IHM** : applications C++ / Qt
+- **Communication industrielle** : Modbus TCP/RTU, IEC 61850
+- **Cybersécurité** : IEC 62443
+
+## Projets perso
+
+Sur mon temps libre, je développe les outils qui me manquent, en Rust, Python ou JavaScript.
+
+- **[Lucarne](https://github.com/olivierlopez44/lucarne)** (Rust) : terminal SSH et explorateur de fichiers pour cibles embarquées, même sans SFTP. Il suffit de SSH et d'un shell : rien à installer sur la cible.
+- **[Pancartes vélo](https://github.com/olivierlopez44/pancarte-velo-route)** (JavaScript) : repère les panneaux d'entrée d'agglomération le long d'un tracé GPX, pour préparer les sprints à la pancarte. [À essayer en ligne](https://olivierlopez44.github.io/pancarte-velo-route/), sans installation.
+
+## Me contacter
+
+[LinkedIn](https://www.linkedin.com/in/olivier-lopez-48b08756/)
